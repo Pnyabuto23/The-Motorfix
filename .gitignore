@@ -1,25 +1,43 @@
-# Django files
+# Django/Web files
+*.pyc
+__pycache__/
 db.sqlite3
+/static/
+/media/
+/staticfiles/
+*.pot
+*.po
+*.mo
+bookings/
+motorfix/
 manage.py
 Procfile
 requirements.txt
-bookings/
-motorfix/
-media/
-static/
-staticfiles/
 useraccounts/
 
-# Android/Gradle
-.gradle/
-/build/
+# Android/Gradle files
 /captures/
 .externalNativeBuild/
 .cxx/
+*.apk
+*.ap_
+*.aab
 
 # Local configuration
 local.properties
+.settings/
+.loadpath
+.recommenders
+.apt_generated/
+.apt_generated_test/
 
 # IDE
 .idea/
 *.iml
+.project
+.classpath
+
+# Temp files
+*~
+.DS_Store
+Thumbs.db
