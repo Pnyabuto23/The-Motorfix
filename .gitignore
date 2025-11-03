@@ -1,0 +1,25 @@
+# Django files
+db.sqlite3
+manage.py
+Procfile
+requirements.txt
+bookings/
+motorfix/
+media/
+static/
+staticfiles/
+useraccounts/
+
+# Android/Gradle
+.gradle/
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Local configuration
+local.properties
+
+# IDE
+.idea/
+*.iml
